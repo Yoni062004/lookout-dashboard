@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T14:53:17.738508+00:00",
+  "updated": "2026-12-07T17:53:57.885136+00:00",
   "standings": {
     "filters": {
       "season": "2026"
@@ -425,7 +425,7 @@
               "id": 9460,
               "name": "Curaçao",
               "shortName": "Curaçao",
-              "tla": "CUW",
+              "tla": "CUR",
               "crest": "https://crests.football-data.org/curacao.svg"
             },
             "playedGames": 3,
