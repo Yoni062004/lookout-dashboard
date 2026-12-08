@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T17:54:22.227272+00:00",
+  "updated": "2026-12-08T17:27:58.030513+00:00",
   "PL": {
     "name": "Premier League",
     "country": "England",
@@ -469,8 +469,8 @@
         "pts": 45,
         "gf_pg": 3.875,
         "ga_pg": 1.125,
-        "att_str": 2.600567,
-        "def_str": 0.745062
+        "att_str": 2.574242,
+        "def_str": 0.739466
       },
       {
         "team": "Real Madrid CF",
@@ -487,8 +487,8 @@
         "pts": 37,
         "gf_pg": 2.4375,
         "ga_pg": 0.875,
-        "att_str": 1.635841,
-        "def_str": 0.579493
+        "att_str": 1.619281,
+        "def_str": 0.57514
       },
       {
         "team": "Club Atlético de Madrid",
@@ -505,8 +505,8 @@
         "pts": 34,
         "gf_pg": 2.1875,
         "ga_pg": 1.25,
-        "att_str": 1.468062,
-        "def_str": 0.827847
+        "att_str": 1.453201,
+        "def_str": 0.821628
       },
       {
         "team": "Real Betis Balompié",
@@ -523,26 +523,26 @@
         "pts": 30,
         "gf_pg": 1.8,
         "ga_pg": 1.4667,
-        "att_str": 1.208005,
-        "def_str": 0.971341
+        "att_str": 1.195777,
+        "def_str": 0.964044
       },
       {
         "team": "Sevilla FC",
         "tla": "SEV",
         "crest": "https://crests.football-data.org/559.png",
         "pos": 5,
-        "pld": 14,
-        "w": 6,
+        "pld": 15,
+        "w": 7,
         "d": 4,
         "l": 4,
-        "gf": 22,
-        "ga": 22,
-        "gd": 0,
-        "pts": 22,
-        "gf_pg": 1.5714,
-        "ga_pg": 1.5714,
-        "att_str": 1.054608,
-        "def_str": 1.040722
+        "gf": 28,
+        "ga": 23,
+        "gd": 5,
+        "pts": 25,
+        "gf_pg": 1.8667,
+        "ga_pg": 1.5333,
+        "att_str": 1.240065,
+        "def_str": 1.007864
       },
       {
         "team": "Real Sociedad de Fútbol",
@@ -559,8 +559,8 @@
         "pts": 22,
         "gf_pg": 1.625,
         "ga_pg": 2.125,
-        "att_str": 1.09056,
-        "def_str": 1.40734
+        "att_str": 1.079521,
+        "def_str": 1.396768
       },
       {
         "team": "Villarreal CF",
@@ -577,8 +577,8 @@
         "pts": 21,
         "gf_pg": 1.6,
         "ga_pg": 1.3333,
-        "att_str": 1.073783,
-        "def_str": 0.883037
+        "att_str": 1.062913,
+        "def_str": 0.876404
       },
       {
         "team": "Athletic Club",
@@ -595,8 +595,8 @@
         "pts": 20,
         "gf_pg": 1.4286,
         "ga_pg": 1.1429,
-        "att_str": 0.958734,
-        "def_str": 0.756889
+        "att_str": 0.949029,
+        "def_str": 0.751203
       },
       {
         "team": "Deportivo Alavés",
@@ -613,8 +613,8 @@
         "pts": 20,
         "gf_pg": 1.4667,
         "ga_pg": 1.4,
-        "att_str": 0.984301,
-        "def_str": 0.927189
+        "att_str": 0.974337,
+        "def_str": 0.920224
       },
       {
         "team": "Real Racing Club de Santander",
@@ -631,8 +631,8 @@
         "pts": 20,
         "gf_pg": 1.6,
         "ga_pg": 2.3333,
-        "att_str": 1.073783,
-        "def_str": 1.545315
+        "att_str": 1.062913,
+        "def_str": 1.533706
       },
       {
         "team": "CA Osasuna",
@@ -649,8 +649,8 @@
         "pts": 19,
         "gf_pg": 1.0667,
         "ga_pg": 1.6,
-        "att_str": 0.715855,
-        "def_str": 1.059644
+        "att_str": 0.708608,
+        "def_str": 1.051684
       },
       {
         "team": "RC Deportivo La Coruña",
@@ -667,8 +667,8 @@
         "pts": 18,
         "gf_pg": 1.2667,
         "ga_pg": 1.5333,
-        "att_str": 0.850078,
-        "def_str": 1.015493
+        "att_str": 0.841473,
+        "def_str": 1.007864
       },
       {
         "team": "Rayo Vallecano de Madrid",
@@ -685,8 +685,8 @@
         "pts": 18,
         "gf_pg": 1.2857,
         "ga_pg": 1.6429,
-        "att_str": 0.862861,
-        "def_str": 1.088028
+        "att_str": 0.854126,
+        "def_str": 1.079854
       },
       {
         "team": "RCD Espanyol de Barcelona",
@@ -703,8 +703,8 @@
         "pts": 17,
         "gf_pg": 1.0667,
         "ga_pg": 1.0667,
-        "att_str": 0.715855,
-        "def_str": 0.70643
+        "att_str": 0.708608,
+        "def_str": 0.701123
       },
       {
         "team": "Valencia CF",
@@ -721,8 +721,8 @@
         "pts": 16,
         "gf_pg": 0.8667,
         "ga_pg": 1.4,
-        "att_str": 0.581632,
-        "def_str": 0.927189
+        "att_str": 0.575744,
+        "def_str": 0.920224
       },
       {
         "team": "RC Celta de Vigo",
@@ -739,8 +739,8 @@
         "pts": 13,
         "gf_pg": 0.8667,
         "ga_pg": 1.2,
-        "att_str": 0.581632,
-        "def_str": 0.794733
+        "att_str": 0.575744,
+        "def_str": 0.788763
       },
       {
         "team": "Getafe CF",
@@ -757,8 +757,8 @@
         "pts": 13,
         "gf_pg": 0.5333,
         "ga_pg": 1.6,
-        "att_str": 0.357928,
-        "def_str": 1.059644
+        "att_str": 0.354304,
+        "def_str": 1.051684
       },
       {
         "team": "Levante UD",
@@ -775,8 +775,8 @@
         "pts": 12,
         "gf_pg": 1.2667,
         "ga_pg": 1.8,
-        "att_str": 0.850078,
-        "def_str": 1.1921
+        "att_str": 0.841473,
+        "def_str": 1.183145
       },
       {
         "team": "Elche CF",
@@ -793,26 +793,26 @@
         "pts": 11,
         "gf_pg": 1.1333,
         "ga_pg": 1.7333,
-        "att_str": 0.760596,
-        "def_str": 1.147948
+        "att_str": 0.752897,
+        "def_str": 1.139325
       },
       {
         "team": "Málaga CF",
         "tla": "MAL",
         "crest": "https://crests.football-data.org/84.png",
         "pos": 20,
-        "pld": 14,
+        "pld": 15,
         "w": 0,
         "d": 5,
-        "l": 9,
-        "gf": 12,
-        "ga": 28,
-        "gd": -16,
+        "l": 10,
+        "gf": 13,
+        "ga": 34,
+        "gd": -21,
         "pts": 5,
-        "gf_pg": 0.8571,
-        "ga_pg": 2.0,
-        "att_str": 0.575241,
-        "def_str": 1.324556
+        "gf_pg": 0.8667,
+        "ga_pg": 2.2667,
+        "att_str": 0.575744,
+        "def_str": 1.489886
       }
     ],
     "scorers": [
@@ -1331,8 +1331,8 @@
         "pts": 36,
         "gf_pg": 2.2857,
         "ga_pg": 0.8571,
-        "att_str": 1.491574,
-        "def_str": 0.557342
+        "att_str": 1.47806,
+        "def_str": 0.554273
       },
       {
         "team": "AS Roma",
@@ -1349,8 +1349,8 @@
         "pts": 33,
         "gf_pg": 2.8571,
         "ga_pg": 0.8571,
-        "att_str": 1.864468,
-        "def_str": 0.557342
+        "att_str": 1.847575,
+        "def_str": 0.554273
       },
       {
         "team": "FC Internazionale Milano",
@@ -1367,8 +1367,8 @@
         "pts": 33,
         "gf_pg": 2.8571,
         "ga_pg": 1.5,
-        "att_str": 1.864468,
-        "def_str": 0.975348
+        "att_str": 1.847575,
+        "def_str": 0.969977
       },
       {
         "team": "AC Milan",
@@ -1385,8 +1385,8 @@
         "pts": 33,
         "gf_pg": 2.1429,
         "ga_pg": 1.0,
-        "att_str": 1.398351,
-        "def_str": 0.650232
+        "att_str": 1.385681,
+        "def_str": 0.646651
       },
       {
         "team": "Como 1907",
@@ -1403,8 +1403,8 @@
         "pts": 29,
         "gf_pg": 1.6429,
         "ga_pg": 0.8571,
-        "att_str": 1.072069,
-        "def_str": 0.557342
+        "att_str": 1.062356,
+        "def_str": 0.554273
       },
       {
         "team": "Frosinone Calcio",
@@ -1421,8 +1421,8 @@
         "pts": 24,
         "gf_pg": 2.2857,
         "ga_pg": 1.7143,
-        "att_str": 1.491574,
-        "def_str": 1.114684
+        "att_str": 1.47806,
+        "def_str": 1.108545
       },
       {
         "team": "Juventus FC",
@@ -1439,8 +1439,8 @@
         "pts": 24,
         "gf_pg": 1.6429,
         "ga_pg": 1.0714,
-        "att_str": 1.072069,
-        "def_str": 0.696677
+        "att_str": 1.062356,
+        "def_str": 0.692841
       },
       {
         "team": "Bologna FC 1909",
@@ -1457,8 +1457,8 @@
         "pts": 22,
         "gf_pg": 1.2857,
         "ga_pg": 1.0714,
-        "att_str": 0.83901,
-        "def_str": 0.696677
+        "att_str": 0.831409,
+        "def_str": 0.692841
       },
       {
         "team": "SSC Napoli",
@@ -1475,8 +1475,8 @@
         "pts": 19,
         "gf_pg": 1.3571,
         "ga_pg": 1.0714,
-        "att_str": 0.885622,
-        "def_str": 0.696677
+        "att_str": 0.877598,
+        "def_str": 0.692841
       },
       {
         "team": "Atalanta BC",
@@ -1493,8 +1493,8 @@
         "pts": 19,
         "gf_pg": 1.7857,
         "ga_pg": 1.9286,
-        "att_str": 1.165292,
-        "def_str": 1.254019
+        "att_str": 1.154734,
+        "def_str": 1.247113
       },
       {
         "team": "Genoa CFC",
@@ -1511,26 +1511,26 @@
         "pts": 17,
         "gf_pg": 1.0714,
         "ga_pg": 1.5714,
-        "att_str": 0.699175,
-        "def_str": 1.021793
+        "att_str": 0.692841,
+        "def_str": 1.016166
       },
       {
         "team": "Cagliari Calcio",
         "tla": "CAG",
         "crest": "https://crests.football-data.org/104.png",
         "pos": 12,
-        "pld": 13,
+        "pld": 14,
         "w": 5,
         "d": 1,
-        "l": 7,
-        "gf": 10,
-        "ga": 18,
-        "gd": -8,
+        "l": 8,
+        "gf": 11,
+        "ga": 21,
+        "gd": -10,
         "pts": 16,
-        "gf_pg": 0.7692,
-        "ga_pg": 1.3846,
-        "att_str": 0.501972,
-        "def_str": 0.900322
+        "gf_pg": 0.7857,
+        "ga_pg": 1.5,
+        "att_str": 0.508083,
+        "def_str": 0.969977
       },
       {
         "team": "Torino FC",
@@ -1547,8 +1547,8 @@
         "pts": 15,
         "gf_pg": 1.2857,
         "ga_pg": 1.5714,
-        "att_str": 0.83901,
-        "def_str": 1.021793
+        "att_str": 0.831409,
+        "def_str": 1.016166
       },
       {
         "team": "AC Monza",
@@ -1565,8 +1565,8 @@
         "pts": 13,
         "gf_pg": 1.5714,
         "ga_pg": 2.0714,
-        "att_str": 1.025457,
-        "def_str": 1.34691
+        "att_str": 1.016166,
+        "def_str": 1.339492
       },
       {
         "team": "US Lecce",
@@ -1583,50 +1583,68 @@
         "pts": 13,
         "gf_pg": 1.0,
         "ga_pg": 1.9286,
-        "att_str": 0.652564,
-        "def_str": 1.254019
-      },
-      {
-        "team": "US Sassuolo Calcio",
-        "tla": "SAS",
-        "crest": "https://crests.football-data.org/471.png",
-        "pos": 16,
-        "pld": 14,
-        "w": 3,
-        "d": 3,
-        "l": 8,
-        "gf": 17,
-        "ga": 31,
-        "gd": -14,
-        "pts": 12,
-        "gf_pg": 1.2143,
-        "ga_pg": 2.2143,
-        "att_str": 0.792399,
-        "def_str": 1.4398
+        "att_str": 0.646651,
+        "def_str": 1.247113
       },
       {
         "team": "ACF Fiorentina",
         "tla": "FIO",
         "crest": "https://crests.football-data.org/99.png",
-        "pos": 17,
-        "pld": 13,
-        "w": 2,
+        "pos": 16,
+        "pld": 14,
+        "w": 3,
         "d": 3,
         "l": 8,
+        "gf": 20,
+        "ga": 30,
+        "gd": -10,
+        "pts": 12,
+        "gf_pg": 1.4286,
+        "ga_pg": 2.1429,
+        "att_str": 0.923788,
+        "def_str": 1.385681
+      },
+      {
+        "team": "Venezia FC",
+        "tla": "VEN",
+        "crest": "https://crests.football-data.org/454.png",
+        "pos": 17,
+        "pld": 14,
+        "w": 3,
+        "d": 1,
+        "l": 10,
+        "gf": 10,
+        "ga": 26,
+        "gd": -16,
+        "pts": 10,
+        "gf_pg": 0.7143,
+        "ga_pg": 1.8571,
+        "att_str": 0.461894,
+        "def_str": 1.200924
+      },
+      {
+        "team": "US Sassuolo Calcio",
+        "tla": "SAS",
+        "crest": "https://crests.football-data.org/471.png",
+        "pos": 18,
+        "pld": 14,
+        "w": 2,
+        "d": 3,
+        "l": 9,
         "gf": 17,
-        "ga": 29,
-        "gd": -12,
+        "ga": 33,
+        "gd": -16,
         "pts": 9,
-        "gf_pg": 1.3077,
-        "ga_pg": 2.2308,
-        "att_str": 0.853352,
-        "def_str": 1.450518
+        "gf_pg": 1.2143,
+        "ga_pg": 2.3571,
+        "att_str": 0.785219,
+        "def_str": 1.524249
       },
       {
         "team": "Udinese Calcio",
         "tla": "UDI",
         "crest": "https://crests.football-data.org/115.png",
-        "pos": 18,
+        "pos": 19,
         "pld": 14,
         "w": 2,
         "d": 3,
@@ -1637,14 +1655,14 @@
         "pts": 9,
         "gf_pg": 1.0,
         "ga_pg": 2.1429,
-        "att_str": 0.652564,
-        "def_str": 1.393355
+        "att_str": 0.646651,
+        "def_str": 1.385681
       },
       {
         "team": "Parma Calcio 1913",
         "tla": "PAR",
         "crest": "https://crests.football-data.org/112.png",
-        "pos": 19,
+        "pos": 20,
         "pld": 14,
         "w": 2,
         "d": 2,
@@ -1655,26 +1673,8 @@
         "pts": 8,
         "gf_pg": 0.7143,
         "ga_pg": 1.8571,
-        "att_str": 0.466117,
-        "def_str": 1.207574
-      },
-      {
-        "team": "Venezia FC",
-        "tla": "VEN",
-        "crest": "https://crests.football-data.org/454.png",
-        "pos": 20,
-        "pld": 14,
-        "w": 2,
-        "d": 1,
-        "l": 11,
-        "gf": 8,
-        "ga": 26,
-        "gd": -18,
-        "pts": 7,
-        "gf_pg": 0.5714,
-        "ga_pg": 1.8571,
-        "att_str": 0.372894,
-        "def_str": 1.207574
+        "att_str": 0.461894,
+        "def_str": 1.200924
       }
     ],
     "scorers": [
@@ -1984,7 +1984,7 @@
       {
         "team": "Le Mans FC",
         "tla": "LMF",
-        "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
+        "crest": "https://crests.football-data.org/535.png",
         "pos": 13,
         "pld": 13,
         "w": 3,
