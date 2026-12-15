@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T20:37:19.579642+00:00",
+  "updated": "2026-12-14T23:54:46.155726+00:00",
   "standings": {
     "filters": {
       "season": "2026"
@@ -1837,7 +1837,7 @@
             "id": 190017,
             "name": "Mustapha Ghorbal",
             "type": "REFEREE",
-            "nationality": null
+            "nationality": "Algeria"
           }
         ]
       },
@@ -5255,7 +5255,7 @@
             "id": 190017,
             "name": "Mustapha Ghorbal",
             "type": "REFEREE",
-            "nationality": null
+            "nationality": "Algeria"
           }
         ]
       },
@@ -7998,7 +7998,7 @@
         "matchday": null,
         "stage": "QUARTER_FINALS",
         "group": null,
-        "lastUpdated": "2026-08-02T20:20:11Z",
+        "lastUpdated": "2026-12-14T10:37:36Z",
         "homeTeam": {
           "id": 762,
           "name": "Argentina",
