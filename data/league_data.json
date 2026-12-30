@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T14:14:22.160633+00:00",
+  "updated": "2026-12-30T13:25:13.306084+00:00",
   "PL": {
     "name": "Premier League",
     "country": "England",
@@ -20,50 +20,68 @@
         "pts": 38,
         "gf_pg": 1.7059,
         "ga_pg": 0.8824,
-        "att_str": 1.221053,
-        "def_str": 0.631579
+        "att_str": 1.22564,
+        "def_str": 0.63062
       },
       {
         "team": "Manchester City FC",
         "tla": "MCI",
         "crest": "https://crests.football-data.org/65.png",
         "pos": 2,
-        "pld": 17,
+        "pld": 18,
         "w": 10,
-        "d": 4,
+        "d": 5,
         "l": 3,
         "gf": 34,
         "ga": 22,
         "gd": 12,
-        "pts": 34,
-        "gf_pg": 2.0,
-        "ga_pg": 1.2941,
-        "att_str": 1.431579,
-        "def_str": 0.926316
+        "pts": 35,
+        "gf_pg": 1.8889,
+        "ga_pg": 1.2222,
+        "att_str": 1.357126,
+        "def_str": 0.873526
       },
       {
         "team": "Brighton & Hove Albion FC",
         "tla": "BHA",
         "crest": "https://crests.football-data.org/397.png",
         "pos": 3,
-        "pld": 17,
+        "pld": 18,
         "w": 10,
-        "d": 3,
+        "d": 4,
         "l": 4,
-        "gf": 36,
-        "ga": 11,
+        "gf": 37,
+        "ga": 12,
         "gd": 25,
-        "pts": 33,
-        "gf_pg": 2.1176,
-        "ga_pg": 0.6471,
-        "att_str": 1.515789,
-        "def_str": 0.463158
+        "pts": 34,
+        "gf_pg": 2.0556,
+        "ga_pg": 0.6667,
+        "att_str": 1.476873,
+        "def_str": 0.476469
+      },
+      {
+        "team": "Leeds United FC",
+        "tla": "LEE",
+        "crest": "https://crests.football-data.org/341.png",
+        "pos": 4,
+        "pld": 18,
+        "w": 8,
+        "d": 6,
+        "l": 4,
+        "gf": 27,
+        "ga": 14,
+        "gd": 13,
+        "pts": 30,
+        "gf_pg": 1.5,
+        "ga_pg": 0.7778,
+        "att_str": 1.077718,
+        "def_str": 0.55588
       },
       {
         "team": "Liverpool FC",
         "tla": "LIV",
         "crest": "https://crests.football-data.org/64.png",
-        "pos": 4,
+        "pos": 5,
         "pld": 17,
         "w": 8,
         "d": 6,
@@ -74,14 +92,14 @@
         "pts": 30,
         "gf_pg": 1.4118,
         "ga_pg": 1.0,
-        "att_str": 1.010526,
-        "def_str": 0.715789
+        "att_str": 1.014323,
+        "def_str": 0.714703
       },
       {
         "team": "Aston Villa FC",
         "tla": "AVL",
         "crest": "https://crests.football-data.org/58.png",
-        "pos": 5,
+        "pos": 6,
         "pld": 17,
         "w": 7,
         "d": 7,
@@ -92,26 +110,8 @@
         "pts": 28,
         "gf_pg": 1.8235,
         "ga_pg": 1.3529,
-        "att_str": 1.305263,
-        "def_str": 0.968421
-      },
-      {
-        "team": "Leeds United FC",
-        "tla": "LEE",
-        "crest": "https://crests.football-data.org/341.png",
-        "pos": 6,
-        "pld": 17,
-        "w": 7,
-        "d": 6,
-        "l": 4,
-        "gf": 22,
-        "ga": 14,
-        "gd": 8,
-        "pts": 27,
-        "gf_pg": 1.2941,
-        "ga_pg": 0.8235,
-        "att_str": 0.926316,
-        "def_str": 0.589474
+        "att_str": 1.310167,
+        "def_str": 0.966951
       },
       {
         "team": "Brentford FC",
@@ -128,8 +128,8 @@
         "pts": 26,
         "gf_pg": 1.7059,
         "ga_pg": 1.0,
-        "att_str": 1.221053,
-        "def_str": 0.715789
+        "att_str": 1.22564,
+        "def_str": 0.714703
       },
       {
         "team": "Chelsea FC",
@@ -146,32 +146,14 @@
         "pts": 26,
         "gf_pg": 1.9412,
         "ga_pg": 1.7647,
-        "att_str": 1.389474,
-        "def_str": 1.263158
-      },
-      {
-        "team": "Hull City AFC",
-        "tla": "HUL",
-        "crest": "https://crests.football-data.org/322.png",
-        "pos": 9,
-        "pld": 17,
-        "w": 6,
-        "d": 7,
-        "l": 4,
-        "gf": 23,
-        "ga": 17,
-        "gd": 6,
-        "pts": 25,
-        "gf_pg": 1.3529,
-        "ga_pg": 1.0,
-        "att_str": 0.968421,
-        "def_str": 0.715789
+        "att_str": 1.394694,
+        "def_str": 1.26124
       },
       {
         "team": "Newcastle United FC",
         "tla": "NEW",
         "crest": "https://crests.football-data.org/67.png",
-        "pos": 10,
+        "pos": 9,
         "pld": 17,
         "w": 7,
         "d": 4,
@@ -182,26 +164,44 @@
         "pts": 25,
         "gf_pg": 1.5294,
         "ga_pg": 1.3529,
-        "att_str": 1.094737,
-        "def_str": 0.968421
+        "att_str": 1.098849,
+        "def_str": 0.966951
+      },
+      {
+        "team": "Hull City AFC",
+        "tla": "HUL",
+        "crest": "https://crests.football-data.org/322.png",
+        "pos": 10,
+        "pld": 18,
+        "w": 6,
+        "d": 7,
+        "l": 5,
+        "gf": 23,
+        "ga": 22,
+        "gd": 1,
+        "pts": 25,
+        "gf_pg": 1.2778,
+        "ga_pg": 1.2222,
+        "att_str": 0.918056,
+        "def_str": 0.873526
       },
       {
         "team": "Tottenham Hotspur FC",
         "tla": "TOT",
         "crest": "https://crests.football-data.org/73.png",
         "pos": 11,
-        "pld": 17,
+        "pld": 18,
         "w": 6,
-        "d": 5,
+        "d": 6,
         "l": 6,
-        "gf": 18,
-        "ga": 17,
+        "gf": 19,
+        "ga": 18,
         "gd": 1,
-        "pts": 23,
-        "gf_pg": 1.0588,
+        "pts": 24,
+        "gf_pg": 1.0556,
         "ga_pg": 1.0,
-        "att_str": 0.757895,
-        "def_str": 0.715789
+        "att_str": 0.758394,
+        "def_str": 0.714703
       },
       {
         "team": "AFC Bournemouth",
@@ -218,14 +218,32 @@
         "pts": 23,
         "gf_pg": 1.2941,
         "ga_pg": 1.3529,
-        "att_str": 0.926316,
-        "def_str": 0.968421
+        "att_str": 0.929796,
+        "def_str": 0.966951
+      },
+      {
+        "team": "Everton FC",
+        "tla": "EVE",
+        "crest": "https://crests.football-data.org/62.png",
+        "pos": 13,
+        "pld": 18,
+        "w": 4,
+        "d": 7,
+        "l": 7,
+        "gf": 18,
+        "ga": 25,
+        "gd": -7,
+        "pts": 19,
+        "gf_pg": 1.0,
+        "ga_pg": 1.3889,
+        "att_str": 0.718479,
+        "def_str": 0.992643
       },
       {
         "team": "Nottingham Forest FC",
         "tla": "NOT",
         "crest": "https://crests.football-data.org/351.png",
-        "pos": 13,
+        "pos": 14,
         "pld": 17,
         "w": 4,
         "d": 6,
@@ -236,26 +254,8 @@
         "pts": 18,
         "gf_pg": 1.0,
         "ga_pg": 1.3529,
-        "att_str": 0.715789,
-        "def_str": 0.968421
-      },
-      {
-        "team": "Everton FC",
-        "tla": "EVE",
-        "crest": "https://crests.football-data.org/62.png",
-        "pos": 14,
-        "pld": 17,
-        "w": 4,
-        "d": 6,
-        "l": 7,
-        "gf": 18,
-        "ga": 25,
-        "gd": -7,
-        "pts": 18,
-        "gf_pg": 1.0588,
-        "ga_pg": 1.4706,
-        "att_str": 0.757895,
-        "def_str": 1.052632
+        "att_str": 0.718479,
+        "def_str": 0.966951
       },
       {
         "team": "Sunderland AFC",
@@ -272,8 +272,8 @@
         "pts": 17,
         "gf_pg": 0.9412,
         "ga_pg": 1.4706,
-        "att_str": 0.673684,
-        "def_str": 1.052632
+        "att_str": 0.676215,
+        "def_str": 1.051034
       },
       {
         "team": "Coventry City FC",
@@ -290,8 +290,8 @@
         "pts": 16,
         "gf_pg": 1.0588,
         "ga_pg": 2.1765,
-        "att_str": 0.757895,
-        "def_str": 1.557895
+        "att_str": 0.760742,
+        "def_str": 1.55553
       },
       {
         "team": "Manchester United FC",
@@ -308,8 +308,8 @@
         "pts": 14,
         "gf_pg": 1.3529,
         "ga_pg": 2.0588,
-        "att_str": 0.968421,
-        "def_str": 1.473684
+        "att_str": 0.972059,
+        "def_str": 1.471447
       },
       {
         "team": "Fulham FC",
@@ -326,8 +326,8 @@
         "pts": 13,
         "gf_pg": 0.8824,
         "ga_pg": 1.5882,
-        "att_str": 0.631579,
-        "def_str": 1.136842
+        "att_str": 0.633952,
+        "def_str": 1.135116
       },
       {
         "team": "Crystal Palace FC",
@@ -344,8 +344,8 @@
         "pts": 13,
         "gf_pg": 1.3529,
         "ga_pg": 2.2941,
-        "att_str": 0.968421,
-        "def_str": 1.642105
+        "att_str": 0.972059,
+        "def_str": 1.639612
       },
       {
         "team": "Ipswich Town FC",
@@ -362,8 +362,8 @@
         "pts": 13,
         "gf_pg": 1.0588,
         "ga_pg": 2.0588,
-        "att_str": 0.757895,
-        "def_str": 1.473684
+        "att_str": 0.760742,
+        "def_str": 1.471447
       }
     ],
     "scorers": [
@@ -376,19 +376,19 @@
         "playedGames": 0
       },
       {
+        "name": "Dominic Calvert-Lewin",
+        "team": "Leeds United FC",
+        "goals": 10,
+        "assists": 2,
+        "penalties": 2,
+        "playedGames": 0
+      },
+      {
         "name": "Nicolas Jackson",
         "team": "Aston Villa FC",
         "goals": 10,
         "assists": 1,
         "penalties": 0,
-        "playedGames": 0
-      },
-      {
-        "name": "Dominic Calvert-Lewin",
-        "team": "Leeds United FC",
-        "goals": 9,
-        "assists": 2,
-        "penalties": 1,
         "playedGames": 0
       },
       {
